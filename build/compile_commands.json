@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/value.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/value.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/value.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/value.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/lexer.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/lexer.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/lexer.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/lexer.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/formatter.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/formatter.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/formatter.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/formatter.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/builtins.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/builtins.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/builtins.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/builtins.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/parser.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/parser.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/parser.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/parser.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -DGMP_REPL_HAVE_READLINE=1 -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_core.dir/src/repl.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/repl.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/repl.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_core.dir/src/repl.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl.dir/src/main.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/src/main.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/src/main.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_tests.dir/tests/test_main.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/tests/test_main.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/tests/test_main.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_tests.dir/tests/test_main.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_tests.dir/tests/test_lexer.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/tests/test_lexer.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/tests/test_lexer.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_tests.dir/tests/test_lexer.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_tests.dir/tests/test_expr.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/tests/test_expr.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/tests/test_expr.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_tests.dir/tests/test_expr.cpp.o"
+},
+{
+  "directory": "/home/shawn/Projects/CC++/gmp_repl/build",
+  "command": "/usr/bin/c++ -I/home/shawn/Projects/CC++/gmp_repl/include -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/gmp_repl_tests.dir/tests/test_math.cpp.o -c /home/shawn/Projects/CC++/gmp_repl/tests/test_math.cpp",
+  "file": "/home/shawn/Projects/CC++/gmp_repl/tests/test_math.cpp",
+  "output": "/home/shawn/Projects/CC++/gmp_repl/build/CMakeFiles/gmp_repl_tests.dir/tests/test_math.cpp.o"
+}
+]

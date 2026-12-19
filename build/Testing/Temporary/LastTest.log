@@ -1,0 +1,82 @@
+Start testing: Dec 19 13:40 CST
+----------------------------------------------------------
+1/4 Testing: lexer
+1/4 Test: lexer
+Command: "/home/shawn/Projects/CC++/gmp_repl/build/gmp_repl_tests" "lexer"
+Directory: /home/shawn/Projects/CC++/gmp_repl/build
+"lexer" start time: Dec 19 13:40 CST
+Output:
+----------------------------------------------------------
+[PASS] lexer.numbers_and_scientific_notation
+[PASS] lexer.identifiers_operators_and_parentheses
+[PASS] lexer.columns_and_empty_input
+[PASS] lexer.rejects_malformed_input
+Passed 4 test(s), failed 0 test(s).
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"lexer" end time: Dec 19 13:40 CST
+"lexer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: expr
+2/4 Test: expr
+Command: "/home/shawn/Projects/CC++/gmp_repl/build/gmp_repl_tests" "expr"
+Directory: /home/shawn/Projects/CC++/gmp_repl/build
+"expr" start time: Dec 19 13:40 CST
+Output:
+----------------------------------------------------------
+[PASS] expr.precedence_and_associativity_in_rational_mode
+[PASS] expr.rational_reduction_and_exact_decimals
+[PASS] expr.float_precision_and_formatter
+[PASS] expr.variables_and_automatic_ans
+[PASS] expr.mode_switch_and_precision_change
+[PASS] expr.division_by_zero_and_invalid_input
+Passed 6 test(s), failed 0 test(s).
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"expr" end time: Dec 19 13:40 CST
+"expr" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: math
+3/4 Test: math
+Command: "/home/shawn/Projects/CC++/gmp_repl/build/gmp_repl_tests" "math"
+Directory: /home/shawn/Projects/CC++/gmp_repl/build
+"math" start time: Dec 19 13:40 CST
+Output:
+----------------------------------------------------------
+[PASS] math.chudnovsky_pi_check_digits_before_and_after
+[PASS] math.rational_builtins
+[PASS] math.float_builtin_functions
+[PASS] math.exp_and_ln
+[PASS] math.sin_and_cos
+Passed 5 test(s), failed 0 test(s).
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"math" end time: Dec 19 13:40 CST
+"math" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: cli_batch
+4/4 Test: cli_batch
+Command: "/usr/bin/cmake" "-DGMP_REPL_EXE=/home/shawn/Projects/CC++/gmp_repl/build/gmp_repl" "-DWORK_DIR=/home/shawn/Projects/CC++/gmp_repl/build" "-P" "/home/shawn/Projects/CC++/gmp_repl/tests/cli_test.cmake"
+Directory: /home/shawn/Projects/CC++/gmp_repl/build
+"cli_batch" start time: Dec 19 13:40 CST
+Output:
+----------------------------------------------------------
+-- gmp_repl CLI batch checks passed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"cli_batch" end time: Dec 19 13:40 CST
+"cli_batch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 19 13:40 CST

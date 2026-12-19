@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/shawn/Projects/CC++/gmp_repl/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
