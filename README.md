@@ -97,3 +97,11 @@ gmp_repl [float:100]> :help
 `sqrt abs pow fact gcd lcm mod floor ceil pi exp ln sin cos`
 
 `pi([digits])` 使用 Chudnovsky 公式与二进制分裂实现；`exp`、`ln`、`sin`、`cos` 使用范围归约加泰勒级数，收敛到当前精度。`exp/ln/sin/cos` 仅在浮点模式可用；`sqrt` 在有理数模式下仅当结果是精确有理数平方根时成功，否则提示切换到浮点模式。
+
+## 许可证
+
+本项目基于 **GNU General Public License v3.0 (GPL-3.0)** 开源。
+
+Copyright (C) 2026 Shawn-Yu
+
+你可以自由地使用、修改和分发本软件，但衍生作品也必须使用相同的 GPL-3.0 许可证开源。详情请参阅 [LICENSE](LICENSE) 文件。
